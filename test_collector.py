@@ -105,3 +105,21 @@ class Checks(unittest.TestCase):
             log[link]=dict(c.lead('kvca',link,'Title'),first='2026-12-20',last='2026-12-21',sources=['kvca'])
         self.assertEqual(len(c.merge(log,[],DAY)),1)
         self.assertEqual(log[base]['first'],'2026-12-20')
+
+    def test_kofia_mobile_failover(self):
+        from urllib.error import URLError
+        calls=[]
+        def get(url):
+            calls.append(url)
+            if url.startswith("https://m.kofia.or.kr/brd/m_33/list.do"):
+                return '<li><a href="/brd/m_33/view.do?seq=43212">[A] 인턴</a><span>2026-12-18</span></li>'
+            raise URLError(TimeoutError())
+        rows, report=c.collect(get,DAY)
+        self.assertEqual(rows[0]['posted'],'2026-12-18')
+        self.assertEqual(rows[0]['url'],'https://www.kofia.or.kr/brd/m_96/view.do?seq=43212')
+        self.assertEqual(report['kofia']['route'],'mobile')
+        self.assertEqual(report['kofia']['primary_error'],'TimeoutError')
+
+    def test_kofia_click(self):
+        html="""<tr><td><a href="#" onclick="fnView('43311');return false;">IB RA</a></td><td>2026.12.21</td></tr>"""
+        self.assertEqual(c.board('kofia',html)[0]['url'],LINK[:-2]+'43311')
