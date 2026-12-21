@@ -15,7 +15,7 @@ SITES = {
     'kubs': 'https://biz.korea.ac.kr/cdc/recruitment/recruitment.html',
     'telegram': 'https://t.me/s/KrFinJobPostings',
 }
-for token in ('fusionworldwide','casetify','coupang','appliedintuition'):
+for token in ('fusionworldwide','casetify','coupang','tenstorrent'):
     SITES[token] = f'https://boards-api.greenhouse.io/v1/boards/{token}/jobs'
 
 
@@ -225,6 +225,9 @@ def collect(get,today):
                 stats['state']='page_limit'
         except Exception as exc:
             stats['state']=type(exc).__name__+str(getattr(exc,'code',''))
+            reason=getattr(exc,'reason',None)
+            if isinstance(reason, Exception):
+                stats['reason']=type(reason).__name__
     return items,report
 
 
@@ -235,7 +238,14 @@ def merge(log, items, today):
         key=r['url']
         if not key:
             continue
+        if urlsplit(key).hostname in ('www.kvca.or.kr','kvca.or.kr'):
+            part = urlsplit(key)
+            number = dict(parse_qsl(part.query)).get('po_no')
+            if number and number.isdigit():
+                key = urlunsplit((part.scheme,part.netloc,part.path,'po_no='+number,''))
         old=log.get(key,{})
+        if len(old.get('url',''))>len(r['url']):
+            r=dict(r,url=old['url'])
         entry={**old,**{k:v for k,v in r.items() if v},'last':high,
                'first':old.get('first',high),
                'sources':sorted(set(old.get('sources',[]))|{r['source']})}
