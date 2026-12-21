@@ -97,3 +97,11 @@ class Checks(unittest.TestCase):
         c.merge(log,[c.lead('kvca',base+'&a_cd=7','A')],DAY)
         self.assertEqual(len(log),1)
         self.assertIn('a_cd=7',next(iter(log.values()))['url'])
+
+    def test_collapse_duplicate_keys_on_disk(self):
+        base='https://www.kvca.or.kr/Program/user_board/listbody.html?po_no=3458'
+        log={}
+        for link in (base,base+'&a_cd=7'):
+            log[link]=dict(c.lead('kvca',link,'Title'),first='2026-12-20',last='2026-12-21',sources=['kvca'])
+        self.assertEqual(len(c.merge(log,[],DAY)),1)
+        self.assertEqual(log[base]['first'],'2026-12-20')
