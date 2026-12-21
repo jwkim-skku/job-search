@@ -1,11 +1,14 @@
 {
-  "generated": "2026-12-21T12:11:57.373685+09:00",
+  "generated": "2026-12-21T12:15:17.463584+09:00",
   "sources": {
     "kofia": {
       "pages": 0,
       "links": 0,
       "state": "URLError",
-      "reason": "TimeoutError"
+      "route": "mobile",
+      "primary_error": "TimeoutError",
+      "reason": "gaierror",
+      "telegram_recent_links": 0
     },
     "kvca": {
       "pages": 2,
