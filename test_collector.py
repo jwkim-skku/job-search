@@ -68,3 +68,24 @@ class Checks(unittest.TestCase):
             report=c.json.loads((path/'latest.json').read_text())
             self.assertEqual(report['count'],1)
             self.assertEqual(report['sources']['telegram']['state'],'TimeoutError')
+
+    def test_detail_links_and_cross_source_merge(self):
+        url='https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&po_no=77&page=5'
+        self.assertIn('a_cd=7',c.clean(url))
+        self.assertNotIn('page=',c.clean(url))
+        log={}
+        a=c.lead('telegram',url,'VC',signal='2026-12-21')
+        b=c.lead('kvca',url.replace('page=5','page=1'),'VC 인턴','2026-12-18')
+        self.assertEqual(c.merge(log,[a,b],DAY),[])
+        self.assertEqual(len(log),1)
+
+    def test_university_undated(self):
+        html='<a href="recruitment_view.html?no=14">Intern 채용마감일:2026.12.23</a>'
+        self.assertIsNone(c.board('kubs',html)[0]['posted'])
+
+    def test_empty_collection(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            path=c.Path(tmp)
+            self.assertFalse(c.run(path,lambda url:'',c.datetime(2026,12,21,tzinfo=c.KST)))
+            self.assertEqual(c.json.loads((path/'latest.json').read_text())['jobs'],[])
