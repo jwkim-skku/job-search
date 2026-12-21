@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:07:18.686701+09:00",
+  "generated": "2026-12-21T12:09:10.899751+09:00",
   "sources": {
     "kofia": {
       "pages": 0,
@@ -42,7 +42,7 @@
       "state": "HTTPError404"
     }
   },
-  "count": 4,
+  "count": 5,
   "jobs": [
     {
       "source": "coupang",
@@ -80,6 +80,18 @@
       "first": "2026-12-21",
       "sources": [
         "coupang"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kvca",
+      "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3458&sm=3_2&type=R",
+      "title": "대전투자금융(주) 직원 채용 재공고",
+      "posted": "2026-12-21",
+      "last": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        "kvca"
       ],
       "status": "listed"
     },
