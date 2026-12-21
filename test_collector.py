@@ -89,3 +89,11 @@ class Checks(unittest.TestCase):
             path=c.Path(tmp)
             self.assertFalse(c.run(path,lambda url:'',c.datetime(2026,12,21,tzinfo=c.KST)))
             self.assertEqual(c.json.loads((path/'latest.json').read_text())['jobs'],[])
+
+    def test_old_kvca_key(self):
+        base='https://www.kvca.or.kr/Program/user_board/listbody.html?po_no=3458'
+        log={}
+        c.merge(log,[c.lead('kvca',base,'A')],DAY)
+        c.merge(log,[c.lead('kvca',base+'&a_cd=7','A')],DAY)
+        self.assertEqual(len(log),1)
+        self.assertIn('a_cd=7',next(iter(log.values()))['url'])
