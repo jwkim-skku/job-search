@@ -80,7 +80,7 @@ class Listing(HTMLParser):
 
     def handle_starttag(self,tag,attrs):
         a = dict(attrs)
-        if tag=='tr':
+        if tag in ('tr','li'):
             self.row = []
         if tag=='div':
             self.depth += 1
@@ -90,6 +90,8 @@ class Listing(HTMLParser):
                 self.body = self.depth
         if tag=='time' and self.post:
             self.post['time'] = day(a.get('datetime'))
+        if tag=='a' and a.get('onclick') and a.get('href','').lower() in ('','#','javascript:void(0);','javascript:;'):
+            a['href']='javascript:'+a['onclick']
         if tag=='a' and a.get('href'):
             self.anchor = (a['href'],[],self.row,self.post if self.body else None)
         if tag=='br':
@@ -101,7 +103,7 @@ class Listing(HTMLParser):
             self.anchor[1].append(s)
 
     def handle_endtag(self,tag):
-        if tag=='tr':
+        if tag in ('tr','li'):
             self.row = []
         if tag=='div':
             if self.body==self.depth:
@@ -132,6 +134,10 @@ def board(source,html):
                 href='view.do?seq='+js[1]
             if 'view.do?' not in href or 'seq=' not in href:
                 continue
+            seq=dict(parse_qsl(urlsplit(href).query)).get('seq','')
+            if not seq.isdigit():
+                continue
+            href='view.do?seq='+seq
         if source=='kvca' and ('listbody' not in href or 'po_no=' not in href):
             continue
         if source=='kubs' and 'recruitment_view' not in href:
@@ -184,6 +190,28 @@ def fetch(url):
         raise ValueError('encoding')
 
 
+KOFIA_MOBILE='https://m.kofia.or.kr/brd/m_33/list.do'
+
+
+def kofia_page(get,url,stats):
+    from urllib.error import URLError, HTTPError
+    stats.setdefault('route','desktop')
+    if stats['route']=='desktop':
+        try:
+            rows=board('kofia',get(url))
+            if rows:
+                return rows
+            stats['primary_error']='NoListingLinks'
+        except HTTPError as exc:
+            if exc.code<500:
+                raise
+            stats['primary_error']='HTTP'+str(exc.code)
+        except (URLError,TimeoutError,ConnectionError) as exc:
+            stats['primary_error']=type(getattr(exc,'reason',exc)).__name__
+        stats['route']='mobile'
+    return board('kofia',get(url.replace(SITES['kofia'],KOFIA_MOBILE,1)))
+
+
 def collect(get,today):
     items,report=[],{}
     cutoff=(today-timedelta(days=2)).isoformat()
@@ -195,13 +223,14 @@ def collect(get,today):
             for i in range(4):
                 if i:
                     time.sleep(1)
-                raw=get(url)
-                if source=='telegram':
-                    rows=telegram(raw)
+                if source=='kofia':
+                    rows=kofia_page(get,url,stats)
+                elif source=='telegram':
+                    rows=telegram(get(url))
                 elif 'greenhouse.io' in base:
-                    rows=company(source,raw)
+                    rows=company(source,get(url))
                 else:
-                    rows=board(source,raw)
+                    rows=board(source,get(url))
                 if not rows and 'greenhouse.io' not in base:
                     raise ValueError('no listing links')
                 ids={r['url'] for r in rows}
@@ -228,6 +257,12 @@ def collect(get,today):
             reason=getattr(exc,'reason',None)
             if isinstance(reason, Exception):
                 stats['reason']=type(reason).__name__
+    if 'kofia' in report:
+        report['kofia']['telegram_recent_links']=len({
+            r['url'] for r in items if r['source']=='telegram'
+            and (r.get('signal') or '')>=cutoff
+            and r['url'].startswith('https://www.kofia.or.kr/brd/m_96/view.do?')
+        })
     return items,report
 
 
