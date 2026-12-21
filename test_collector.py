@@ -123,3 +123,20 @@ class Checks(unittest.TestCase):
     def test_kofia_click(self):
         html="""<tr><td><a href="#" onclick="fnView('43311');return false;">IB RA</a></td><td>2026.12.21</td></tr>"""
         self.assertEqual(c.board('kofia',html)[0]['url'],LINK[:-2]+'43311')
+
+    def test_report_handoff(self):
+        """The notification consumer needs matching snapshots and unique links."""
+        from tempfile import TemporaryDirectory
+        def fixture(url):
+            if url == c.SITES['kvca']:
+                return ROW.replace('view.do?seq','listbody.html?po_no') * 2
+            return ''
+        with TemporaryDirectory() as tmp:
+            root=c.Path(tmp)
+            self.assertTrue(c.run(root,fixture,c.datetime(2026,12,21,8,17,tzinfo=c.KST)))
+            status=c.json.loads((root/'status.json').read_text('utf8'))
+            latest=c.json.loads((root/'latest.json').read_text('utf8'))
+            self.assertEqual(status, {k:v for k,v in latest.items() if k!='jobs'})
+            self.assertEqual(status['count'],len(latest['jobs']))
+            self.assertEqual(len(latest['jobs']),1)
+            self.assertEqual(latest['jobs'][0]['status'],'listed')
