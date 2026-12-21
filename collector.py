@@ -36,7 +36,10 @@ def clean(link):
     pairs = [(k,v) for k,v in parse_qsl(p.query)
              if not re.match('utm_|token|email|password|signature|session|gh_src|access_token|fbclid',k,re.I)]
     if keep and any(k==keep for k,v in pairs):
-        pairs = [(k,v) for k,v in pairs if k==keep]
+        fields={keep}
+        if host=='kvca.or.kr':
+            fields.update(('a_cd','a_gb','a_item','sm','type'))
+        pairs = [(k,v) for k,v in pairs if k in fields]
     if host.endswith('linkedin.com') and '/jobs/view/' in path:
         match = re.search(r'(\d{7,})/?$',path)
         if match:
