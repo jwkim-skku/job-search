@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-21T12:09:10.899751+09:00",
+  "generated": "2026-12-21T12:11:04.787035+09:00",
   "sources": {
     "kofia": {
       "pages": 0,
       "links": 0,
-      "state": "URLError"
+      "state": "URLError",
+      "reason": "TimeoutError"
     },
     "kvca": {
       "pages": 2,
@@ -36,13 +37,13 @@
       "links": 354,
       "state": "ok"
     },
-    "appliedintuition": {
-      "pages": 0,
-      "links": 0,
-      "state": "HTTPError404"
+    "tenstorrent": {
+      "pages": 1,
+      "links": 1,
+      "state": "ok"
     }
   },
-  "count": 5,
+  "count": 4,
   "jobs": [
     {
       "source": "coupang",
@@ -86,18 +87,6 @@
     {
       "source": "kvca",
       "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3458&sm=3_2&type=R",
-      "title": "대전투자금융(주) 직원 채용 재공고",
-      "posted": "2026-12-21",
-      "last": "2026-12-21",
-      "first": "2026-12-21",
-      "sources": [
-        "kvca"
-      ],
-      "status": "listed"
-    },
-    {
-      "source": "kvca",
-      "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?po_no=3458",
       "title": "대전투자금융(주) 직원 채용 재공고",
       "posted": "2026-12-21",
       "last": "2026-12-21",
