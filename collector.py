@@ -231,18 +231,32 @@ def collect(get,today):
     return items,report
 
 
+def identity(key):
+    part=urlsplit(key)
+    if part.hostname in ('www.kvca.or.kr','kvca.or.kr'):
+        number=dict(parse_qsl(part.query)).get('po_no')
+        if number and number.isdigit():
+            return urlunsplit((part.scheme,part.netloc,part.path,'po_no='+number,''))
+    return key
+
+
 def merge(log, items, today):
+    for prior in list(log):
+        key=identity(prior)
+        if key!=prior:
+            row=log.pop(prior)
+            other=log.get(key,row)
+            log[key]={**other,**row,'first':min(row['first'],other['first']),
+                      'last':max(row['last'],other['last']),
+                      'sources':sorted(set(row['sources']+other['sources']))}
+
     low=(today-timedelta(days=2)).isoformat()
     high=today.isoformat()
     for r in items:
         key=r['url']
         if not key:
             continue
-        if urlsplit(key).hostname in ('www.kvca.or.kr','kvca.or.kr'):
-            part = urlsplit(key)
-            number = dict(parse_qsl(part.query)).get('po_no')
-            if number and number.isdigit():
-                key = urlunsplit((part.scheme,part.netloc,part.path,'po_no='+number,''))
+        key=identity(key)
         old=log.get(key,{})
         if len(old.get('url',''))>len(r['url']):
             r=dict(r,url=old['url'])
