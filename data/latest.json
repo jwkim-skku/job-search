@@ -1,0 +1,99 @@
+{
+  "generated": "2026-12-21T12:07:18.686701+09:00",
+  "sources": {
+    "kofia": {
+      "pages": 0,
+      "links": 0,
+      "state": "URLError"
+    },
+    "kvca": {
+      "pages": 2,
+      "links": 20,
+      "state": "ok"
+    },
+    "kubs": {
+      "pages": 4,
+      "links": 80,
+      "state": "page_limit"
+    },
+    "telegram": {
+      "pages": 1,
+      "links": 297,
+      "state": "ok"
+    },
+    "fusionworldwide": {
+      "pages": 1,
+      "links": 3,
+      "state": "ok"
+    },
+    "casetify": {
+      "pages": 1,
+      "links": 5,
+      "state": "ok"
+    },
+    "coupang": {
+      "pages": 1,
+      "links": 354,
+      "state": "ok"
+    },
+    "appliedintuition": {
+      "pages": 0,
+      "links": 0,
+      "state": "HTTPError404"
+    }
+  },
+  "count": 4,
+  "jobs": [
+    {
+      "source": "coupang",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455824",
+      "title": "[쿠팡풀필먼트서비스] 물류센터 운영 및 공정 관리자 (인천51/52센터) · South Korea",
+      "posted": "2026-12-21",
+      "signal": "2026-12-21",
+      "last": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        "coupang"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "coupang",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8484517",
+      "title": "[쿠팡풀필먼트서비스] 물류센터 보건관리자 (인천51센터) · South Korea",
+      "posted": "2026-12-21",
+      "signal": "2026-12-21",
+      "last": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        "coupang"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "coupang",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497393",
+      "title": "Sr. Director, Machine Learning Engineering · Seoul, South Korea",
+      "posted": "2026-12-21",
+      "signal": "2026-12-21",
+      "last": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        "coupang"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kvca",
+      "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?po_no=3458",
+      "title": "대전투자금융(주) 직원 채용 재공고",
+      "posted": "2026-12-21",
+      "last": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        "kvca"
+      ],
+      "status": "listed"
+    }
+  ]
+}
