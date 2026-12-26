@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:11:11.989773+09:00",
+  "generated": "2026-12-26T12:05:06.794078+09:00",
   "sources": {
     "kofia": {
       "pages": 0,
@@ -8,7 +8,7 @@
       "route": "mobile",
       "primary_error": "TimeoutError",
       "reason": "gaierror",
-      "telegram_recent_links": 39
+      "telegram_recent_links": 17
     },
     "kvca": {
       "pages": 2,
@@ -46,67 +46,15 @@
       "state": "ok"
     }
   },
-  "count": 63,
+  "count": 31,
   "jobs": [
-    {
-      "source": "kubs",
-      "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=15025",
-      "title": "[JTI코리아] 2027년 상반기 JTI Korea Traineeship 모집 (~1/4)",
-      "posted": "2026-12-23",
-      "deadline": "2027-01-04",
-      "last": "2026-12-25",
-      "first": "2026-12-23",
-      "sources": [
-        "kubs"
-      ],
-      "status": "listed"
-    },
     {
       "source": "coupang",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8505686",
       "title": "[쿠팡 Ads] Sr. Manager, Business Development(신규 광고 영업 팀장) · Seoul, South Korea",
       "posted": "2026-12-24",
       "signal": "2026-12-24",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "coupang"
-      ],
-      "status": "listed"
-    },
-    {
-      "source": "coupang",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8505821",
-      "title": "[쿠팡] 이츠 B2B 사업 전략 PM 주니어 (3년 이상) · Seoul, South Korea",
-      "posted": "2026-12-23",
-      "signal": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "coupang"
-      ],
-      "status": "listed"
-    },
-    {
-      "source": "coupang",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8505835",
-      "title": "[쿠팡이츠서비스] 배달 운영 전략 기획 Junior · Seoul, South Korea",
-      "posted": "2026-12-23",
-      "signal": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-23",
-      "sources": [
-        "coupang"
-      ],
-      "status": "listed"
-    },
-    {
-      "source": "coupang",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8505850",
-      "title": "[쿠팡] Senior Principal, Compliance (Privacy Compliance Monitoring) · Seoul, South Korea",
-      "posted": "2026-12-23",
-      "signal": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "coupang"
@@ -119,33 +67,7 @@
       "title": "Director, Account Management (3P Enterprise) · Seoul, South Korea",
       "posted": "2026-12-24",
       "signal": "2026-12-24",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "coupang"
-      ],
-      "status": "listed"
-    },
-    {
-      "source": "coupang",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8508462",
-      "title": "[쿠팡] Eats Food Strategy 프로모션 마케팅 담당자 (경력) · Seoul, South Korea",
-      "posted": "2026-12-23",
-      "signal": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "coupang"
-      ],
-      "status": "listed"
-    },
-    {
-      "source": "coupang",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8510399",
-      "title": "[쿠팡] 전략 영업팀장 (쿠팡이츠) · Seoul, South Korea",
-      "posted": "2026-12-23",
-      "signal": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "coupang"
@@ -158,7 +80,7 @@
       "title": "[Coupang Ads] Program Manager, Ads Incentive (세일즈 인센티브 설계) · Seoul, South Korea",
       "posted": "2026-12-24",
       "signal": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "coupang"
@@ -171,7 +93,7 @@
       "title": "[Coupang Ads] Program Manager, Ads Trust & Product Support (광고 리스크 관리) · Seoul, South Korea",
       "posted": "2026-12-24",
       "signal": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "coupang"
@@ -184,7 +106,7 @@
       "title": "[Coupang Ads] Customer Engagement & Programs Manager (계약직) · Seoul, South Korea",
       "posted": "2026-12-24",
       "signal": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "coupang"
@@ -193,70 +115,10 @@
     },
     {
       "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43678",
-      "title": "[한국투자증권] DCM 경력직 채용",
-      "posted": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "kofia",
-        "telegram"
-      ],
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "status": "listed"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43679",
-      "title": "[마스터자산운용] 액티브 주식형 펀드 책임운용역 채용",
-      "posted": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "kofia",
-        "telegram"
-      ],
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "status": "listed"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43680",
-      "title": "[토스증권] 컴플라이언스 담당자 (사전검토, 모니터링) 채용",
-      "posted": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "kofia",
-        "telegram"
-      ],
-      "signal": "2026-12-24",
-      "message": "KrFinJobPostings/1963",
-      "status": "listed"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43681",
-      "title": "[토스증권] 해외 주식 운영 담당자 (데스크) 채용",
-      "posted": "2026-12-23",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "kofia",
-        "telegram"
-      ],
-      "signal": "2026-12-24",
-      "message": "KrFinJobPostings/1963",
-      "status": "listed"
-    },
-    {
-      "source": "telegram",
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43682",
       "title": "[현대자산운용] 대체투자본부 인프라팀 채용",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "kofia",
@@ -271,7 +133,7 @@
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43683",
       "title": "[DB증권] PF부문 투자금융3팀 경력 1명 (대리~과장)",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "kofia",
@@ -286,7 +148,7 @@
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43684",
       "title": "[케이펙스자산운용] 투자운용본부 펀드투자·운용 담당 경력직(대리급) 채용 공고",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "kofia",
@@ -301,7 +163,7 @@
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43685",
       "title": "[오스카자산운용] 투자운용본부 펀드 설정 및 운용 담당 경력직 (과/차장급) 채용",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "kofia",
@@ -316,7 +178,7 @@
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43686",
       "title": "[산은인프라자산운용] 자산운용부문 채용(발전플랜트·발전관리·도로ESG·철도환경)",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "kofia",
@@ -331,7 +193,7 @@
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43687",
       "title": "[피앤케이자산운용] 주택매입금융본부 사원, 대리급 채용 공고",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-24",
       "sources": [
         "kofia",
@@ -346,7 +208,7 @@
       "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3462&sm=3_2&type=R",
       "title": "(주)솔리더스인베스트먼트 투자팀 채용공고",
       "posted": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "kvca"
@@ -355,271 +217,11 @@
     },
     {
       "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43658",
-      "title": "[부국증권] 금융솔루션부문 신입직원 채용 공고",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43659",
-      "title": "[현대차증권] 마케팅팀 콘텐츠 제작 아르바이트 채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43660",
-      "title": "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661",
-      "title": "[IBK투자증권] PB 경력직 채용공고(상시)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43662",
-      "title": "[코레이트자산운용] 준법감시본부 사내변호사 채용 (과장급)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43663",
-      "title": "[코레이트자산운용] 준법감시본부 경력직 채용 (차장급)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
-      "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43665",
-      "title": "[리판자산운용] 투자운용본부 신입/경력 직원 채용 (~2027.01.20)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43666",
-      "title": "[한화투자증권] 연급기획팀 퇴직연금 RK 및 운영 경력 채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43667",
-      "title": "삼성화재 연금·은퇴자산 관리 전문 컨설턴트 모집 (금융권 경력자 우대)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43668",
-      "title": "[에프앤가이드] 각 부문 채용 공고",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43669",
-      "title": "[제이알투자운용] 해외사업개발실 베트남 부동산 개발·운용 핵심 인재 채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43670",
-      "title": "[KIS자산평가] 파생평가본부 TR실 파견직 채용 공고",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43671",
-      "title": "[현대차증권] 경인권역 지점업무/텔러 채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43672",
-      "title": "[신한은행] 투자자산수탁부 국민연금공단 업무지원계약인력 채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43673",
-      "title": "[갤럭시아에프엔] 국내 최초 수익증권투자중개업(조각투자) 예비인가 승인 기업 인재 채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43674",
-      "title": "[BNK투자증권] 대표이사 비서 경력직원 채용 (~12/31)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43675",
-      "title": "[삼성자산운용] 인프라투자본부 인프라투자팀 경력 채용 안내 (~1/10)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43676",
-      "title": "[블랙보드자산운용] 경영지원본부 신입 혹은 경력직 채용 공고",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677",
-      "title": "[메리츠대체투자운용(주)] 투자운용본부 채용공고 (인턴, 사원, 대리급 ~27.01.03)",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1960",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43688",
       "title": "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -632,7 +234,7 @@
       "title": "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -645,7 +247,7 @@
       "title": "[케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -658,7 +260,7 @@
       "title": "미래에셋증권 리서치센터 RA AS채용(국내.글로벌 제약바이오 총 1명)",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -671,7 +273,7 @@
       "title": "[흥국자산운용] LDI대체투자본부 경력직 채용공고",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -684,7 +286,7 @@
       "title": "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -697,7 +299,7 @@
       "title": "[헤리티지자산운용] 사내변호사 경력직 채용",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -710,7 +312,7 @@
       "title": "[NH-Amundi자산운용] ETF투자부문 ETF운용팀 경력직원 채용공고",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -723,7 +325,7 @@
       "title": "[NH-Amundi자산운용] 마케팅부문 WM연금마케팅본부 경력직원 채용공고",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1962",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -736,7 +338,7 @@
       "title": "(주)솔리더스인베스트먼트 투자팀 채용공고",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -749,7 +351,7 @@
       "title": "[State Street] Credit Risk, Officer",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -762,21 +364,8 @@
       "title": "[State Street] Branch Manager and Client Acquisition for GlobalLINK Seoul, Vice President",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-21",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.linkedin.com/jobs/view/4504652550/",
-      "title": "[SMBC Group] Senior Analyst, Global Markets Sales – Corporate Sales",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
       "sources": [
         "telegram"
       ],
@@ -788,7 +377,7 @@
       "title": "[Citi] 다국적기업본부 RA",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -801,7 +390,7 @@
       "title": "[MUFG] Director, GSB",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -814,7 +403,7 @@
       "title": "[카카오뱅크 Kakaobank] 네트워크 아키텍트",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -827,7 +416,7 @@
       "title": "[카카오뱅크 Kakaobank] ClickHouse 엔지니어",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -840,21 +429,8 @@
       "title": "[MUFG] Director",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
-      "sources": [
-        "telegram"
-      ],
-      "status": "verify"
-    },
-    {
-      "source": "telegram",
-      "url": "https://www.linkedin.com/jobs/view/4505916223/",
-      "title": "[KB Securities] KB증권 경력직 수시채용",
-      "signal": "2026-12-23",
-      "message": "KrFinJobPostings/1961",
-      "last": "2026-12-25",
-      "first": "2026-12-24",
       "sources": [
         "telegram"
       ],
@@ -866,7 +442,7 @@
       "title": "[WorldQuant] Quantitative Researcher",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
@@ -879,7 +455,7 @@
       "title": "[MUFG] Vice President, IT Risk, Governance & Information Security Leader (Team Manager/TeamJang)",
       "signal": "2026-12-24",
       "message": "KrFinJobPostings/1963",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         "telegram"
