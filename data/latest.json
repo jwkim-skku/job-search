@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-27T11:38:41.280700+09:00",
+  "generated": "2026-12-28T11:53:05.107494+09:00",
   "sources": {
     "kofia": {
-      "pages": 1,
-      "links": 10,
+      "pages": 2,
+      "links": 20,
       "state": "ok",
       "route": "desktop",
       "telegram_recent_links": 0
     },
     "kvca": {
-      "pages": 1,
-      "links": 10,
+      "pages": 2,
+      "links": 20,
       "state": "ok"
     },
     "kubs": {
       "pages": 4,
-      "links": 70,
+      "links": 64,
       "state": "page_limit"
     },
     "telegram": {
@@ -35,7 +35,7 @@
     },
     "coupang": {
       "pages": 1,
-      "links": 355,
+      "links": 354,
       "state": "ok"
     },
     "tenstorrent": {
@@ -44,6 +44,118 @@
       "state": "ok"
     }
   },
-  "count": 0,
-  "jobs": []
+  "count": 9,
+  "jobs": [
+    {
+      "source": "kubs",
+      "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=15028",
+      "title": "[스노우] EPIK 템플릿 콘텐츠 기획/운영 체험형 인턴 채용",
+      "posted": "2026-12-28",
+      "deadline": "2027-01-04",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kubs"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "coupang",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455855",
+      "title": "[쿠팡풀필먼트서비스] 물류센터 운영 및 공정 관리자 (양지 5센터) · South Korea",
+      "posted": "2026-12-27",
+      "signal": "2026-12-27",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "coupang"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "coupang",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497701",
+      "title": "[CPLB] 개인정보 보호 및 데이터 컴플라이언스 담당자 (Chief Privacy Officer) · Seoul, South Korea",
+      "posted": "2026-12-28",
+      "signal": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "coupang"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kofia",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43698",
+      "title": "[키움증권] S&T Market부문 FX팀(FX 및 채권운용) 경력직 채용 공고 (~1/15)",
+      "posted": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kofia"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kofia",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43699",
+      "title": "[이지스자산운용] 증권부문 헤지펀드운용2파트 파트장 모집",
+      "posted": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kofia"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kofia",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43700",
+      "title": "[파인밸류자산운용] 준법감시인 채용공고",
+      "posted": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kofia"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kofia",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43701",
+      "title": "[서스틴베스트] 스튜어드십팀 팀장급 연구원 채용",
+      "posted": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kofia"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kvca",
+      "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_cd=7&a_gb=board&a_item=0&po_no=3463&sm=3_2&type=R",
+      "title": "[JB인베스트먼트] 경영지원본부(인턴) 채용 공고",
+      "posted": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kvca"
+      ],
+      "status": "listed"
+    },
+    {
+      "source": "kubs",
+      "url": "https://biz.korea.ac.kr/cdc/recruitment/recruitment_view.html?no=15027",
+      "title": "[BNH인베스트먼트] 펀드관리·경영지원 인턴 채용 공고",
+      "deadline": "2026-12-28",
+      "last": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        "kubs"
+      ],
+      "status": "verify"
+    }
+  ]
 }
