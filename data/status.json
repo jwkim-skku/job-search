@@ -1,12 +1,14 @@
 {
-  "generated": "2026-12-29T13:40:23.714516+09:00",
+  "generated": "2026-12-30T12:32:52.493035+09:00",
   "sources": {
     "kofia": {
-      "pages": 4,
-      "links": 40,
-      "state": "ok",
-      "route": "desktop",
-      "telegram_recent_links": 18
+      "pages": 2,
+      "links": 20,
+      "state": "URLError",
+      "route": "mobile",
+      "primary_error": "TimeoutError",
+      "reason": "gaierror",
+      "telegram_recent_links": 34
     },
     "kvca": {
       "pages": 2,
@@ -15,12 +17,12 @@
     },
     "kubs": {
       "pages": 4,
-      "links": 68,
+      "links": 74,
       "state": "page_limit"
     },
     "telegram": {
       "pages": 2,
-      "links": 520,
+      "links": 526,
       "state": "ok"
     },
     "fusionworldwide": {
@@ -35,7 +37,7 @@
     },
     "coupang": {
       "pages": 1,
-      "links": 351,
+      "links": 354,
       "state": "ok"
     },
     "tenstorrent": {
@@ -44,5 +46,5 @@
       "state": "ok"
     }
   },
-  "count": 42
+  "count": 66
 }
