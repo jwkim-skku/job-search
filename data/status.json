@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T12:43:30.045812+09:00",
+  "generated": "2027-01-01T12:49:56.181848+09:00",
   "sources": {
     "kofia": {
       "pages": 0,
@@ -8,7 +8,7 @@
       "route": "mobile",
       "primary_error": "TimeoutError",
       "reason": "gaierror",
-      "telegram_recent_links": 29
+      "telegram_recent_links": 22
     },
     "kvca": {
       "pages": 2,
@@ -17,12 +17,12 @@
     },
     "kubs": {
       "pages": 4,
-      "links": 75,
+      "links": 70,
       "state": "page_limit"
     },
     "telegram": {
       "pages": 2,
-      "links": 538,
+      "links": 540,
       "state": "ok"
     },
     "fusionworldwide": {
@@ -46,5 +46,5 @@
       "state": "ok"
     }
   },
-  "count": 63
+  "count": 53
 }
