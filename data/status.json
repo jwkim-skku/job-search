@@ -1,18 +1,18 @@
 {
-  "generated": "2027-01-01T12:49:56.181848+09:00",
+  "generated": "2027-01-02T12:31:38.895568+09:00",
   "sources": {
     "kofia": {
-      "pages": 0,
-      "links": 0,
+      "pages": 1,
+      "links": 10,
       "state": "URLError",
       "route": "mobile",
       "primary_error": "TimeoutError",
       "reason": "gaierror",
-      "telegram_recent_links": 22
+      "telegram_recent_links": 9
     },
     "kvca": {
-      "pages": 2,
-      "links": 20,
+      "pages": 1,
+      "links": 10,
       "state": "ok"
     },
     "kubs": {
@@ -46,5 +46,5 @@
       "state": "ok"
     }
   },
-  "count": 53
+  "count": 9
 }
